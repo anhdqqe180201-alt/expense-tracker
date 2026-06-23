@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Personal Expense Tracker</h1>
+
+<div class="form-container">
+
+    <input type="hidden" id="editIndex">
+
+    <input type="text" id="name" placeholder="Expense Name">
+
+    <input type="number" id="amount" placeholder="Amount">
+
+    <select id="category">
+        <option value="Food">Food</option>
+        <option value="Transport">Transport</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Bills">Bills</option>
+        <option value="Other">Other</option>
+    </select>
+
+    <input type="date" id="date">
+
+    <input type="text" id="note" placeholder="Short Note">
+
+    <button onclick="saveExpense()">Save Expense</button>
+
+</div>
+
+<h2>Expense List</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Amount</th>
+            <th>Category</th>
+            <th>Date</th>
+            <th>Note</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody id="expenseTable"></tbody>
+</table>
+
+<h2>Summary by Category</h2>
+
+<ul id="summary"></ul>
+
+<script src="script.js"></script>
+
+</body>
+</html>

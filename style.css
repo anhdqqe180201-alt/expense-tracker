@@ -1,0 +1,54 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1{
+    color: #2c3e50;
+}
+
+.form-container{
+    margin-bottom: 20px;
+}
+
+input,
+select,
+button{
+    padding: 8px;
+    margin: 5px;
+}
+
+button{
+    cursor: pointer;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td{
+    border: 1px solid #ccc;
+}
+
+th{
+    background: #f4f4f4;
+}
+
+th, td{
+    padding: 10px;
+    text-align: center;
+}
+
+.edit-btn{
+    background: orange;
+}
+
+.delete-btn{
+    background: crimson;
+    color: white;
+}
+
+li{
+    margin: 5px 0;
+}
